@@ -1,4 +1,5 @@
-#FrameExtractor
+# FrameExtractor
+The FrameExtractor is a C# application with a WPF UI. It allows you to extract single frames from a video. To do this you set a step size in milliseconds and in this steps single frames will be extracted from the whole video. The point is you define a region of interest at the beginning and all extracted frames contain only this region. Everything around the region will be removed. Optionally you can set the size of the saved frames to NxN and remove distortion from the images by setting the intrinsic camera parameters and distortion coefficients.
 
 # Requirments
 - Caliburn Micro v3.1.0 (http://caliburnmicro.com/)
@@ -18,3 +19,5 @@ The FrameGrabber is already integrated in the solution. You only have to build i
 ## Install EmguCV
 Installing EmguCV is a little bit tricky but not very hard if you follow the steps from the EmguCV website to install it on windows (http://www.emgu.com/wiki/index.php/Download_And_Installation). Pay attention to point 1.4 if you are getting an Emgu.CV.CvInvoke-Exception
 
+## Picture of the application
+[[https://github.com/cavus700/FrameExtractor/blob/master/FrameExtractor.PNG|alt=octocat]]
