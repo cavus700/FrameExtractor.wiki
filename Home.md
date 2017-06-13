@@ -1,8 +1,8 @@
 # Requirments
--Caliburn Micro v3.1.0
--FrameGrabber from CodeProject 
+- Caliburn Micro v3.1.0
+- FrameGrabber from CodeProject 
     (https://www.codeproject.com/Articles/13237/Extract-Frames-from-Video-Files)
--EmguCV v3.X
+- EmguCV v3.X
 
 # Installation
 To use the FrameExtractor a couple of libraries are neccessary to extract single frames from the video and optional remove the distortion from a camera lense
